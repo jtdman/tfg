@@ -1,0 +1,17 @@
+{
+  "name": "thefrenchgroup",
+  "version": "1.0.0",
+  "description": "The French Group - Modern IT Consulting & Cloud Solutions",
+  "main": "index.html",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "serve-php": "php -S localhost:8080"
+  },
+  "keywords": [
+    "IT consulting",
+    "cloud solutions",
+    "software development"
+  ],
+  "author": "The French Group",
+  "license": "MIT"
+}
